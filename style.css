@@ -57,14 +57,24 @@ nav a{
   text-shadow: 2px 2px 4px rgb(191, 184, 41);
 }
 
-#l1 {
+ #l1 {
+  flex:1;
+  justify-content: center;
+  align-items: center;
+
 
 }
 
 #m1 {
+  flex:1;
+  justify-content: center;
+  align-items: center;
 
 }
 
 #r1 {
+  flex:1;
+  justify-content: center;
+  align-items: center;
   
 }
