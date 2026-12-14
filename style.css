@@ -44,6 +44,7 @@ nav a{
   color:rgb(200, 202, 56);
   font-size:30px;
   text-align:center;
+  margin:110px;
 }
 
 #recommendation {
@@ -61,7 +62,7 @@ nav a{
   flex:1;
   justify-content: center;
   align-items: center;
-
+  margin: 5px;
 
 }
 
@@ -69,6 +70,7 @@ nav a{
   flex:1;
   justify-content: center;
   align-items: center;
+  margin: 5px;
 
 }
 
@@ -76,5 +78,25 @@ nav a{
   flex:1;
   justify-content: center;
   align-items: center;
-  
+  margin: 3px;
+}
+
+#l3 {
+  margin: 10px;
+  flex:1;
+  text-align: center;
+
+}
+
+#m3 {
+  flex:1;
+  text-align: center;
+  margin:20px;
+
+}
+
+#r3 {
+  text-align: center;
+  margin: 10px;
+  flex:1;
 }
