@@ -100,3 +100,12 @@ nav a{
   margin: 10px;
   flex:1;
 }
+
+#left1 {
+  flex:1;
+}
+
+#right1 {
+  flex:1;
+  border-left:1px solid black;
+}
