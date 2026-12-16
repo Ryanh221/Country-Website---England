@@ -1,7 +1,7 @@
 * {box-sizing: border-box}
 
 /* Container needed to position the overlay. Adjust the width as needed */
-.container {
+.mycontainer {
   position: relative;
   width: 50%;
   max-width: 300px;
@@ -31,6 +31,6 @@
 }
 
 /* When you mouse over the container, fade in the overlay title */
-.container:hover .overlay {
+.mycontainer:hover .overlay {
   opacity: 1;
 }
