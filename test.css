@@ -7,8 +7,32 @@
   max-width: 500px;
 }
 
+.mycontainer1 {
+  position: relative;
+  width: 100%;
+  max-width: 590px;
+}
+
+.mycontainer2 {
+  position: relative;
+  width: 100%;
+  max-width: 490px;
+}
+
 /* Make the image to responsive */
 .image {
+  display: block;
+  width: 500px;
+  height: auto;
+}
+
+.image1 {
+  display: block;
+  width: 500px;
+  height: auto;
+}
+
+.image2 {
   display: block;
   width: 500px;
   height: auto;
@@ -35,3 +59,13 @@
 .mycontainer:hover .overlay {
   opacity: 1;
 }
+
+.mycontainer1:hover .overlay {
+  opacity: 1;
+}
+
+.mycontainer2:hover .overlay {
+  opacity: 1;
+}
+
+/*width: 600px;  height:200px;  */ 

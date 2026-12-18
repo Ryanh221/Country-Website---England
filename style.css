@@ -109,3 +109,13 @@ nav a{
   flex:1;
   border-left:1px solid black;
 }
+
+#hover1 {
+    flex:1;
+    margin:20px;
+}
+
+#hover2 {
+  flex:1;
+  margin:20px
+}
